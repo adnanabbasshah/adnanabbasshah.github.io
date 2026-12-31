@@ -7,8 +7,8 @@ first_name: Adnan
 middle_name: Abbas
 last_name: Shah
 contact_note: >
-  Email is the fastest way to reach me. I am open to PhD positions, research
-  collaborations, and geospatial consulting.
+  Email is the fastest way to reach me. I am open to research
+  collaborations and geospatial consulting.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   GIS, remote sensing and machine learning researcher working on drought, compound
   climate extremes, land cover change and water resources across South Asia.

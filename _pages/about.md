@@ -3,6 +3,7 @@ layout: about
 title: about
 permalink: /
 subtitle: >
+  PhD student, University of Bari Aldo Moro, Italy ·
   GIS Consultant, Sustainable Environmental Management (SEM) Pvt. Ltd., Islamabad ·
   Environmental and Air Quality Research Lab, COMSATS University Islamabad.
 
@@ -11,7 +12,6 @@ profile:
   image: prof_pic.png
   image_circular: false
   more_info: >
-    <p>Islamabad, Pakistan</p>
     <p>syedadnanshahn@gmail.com</p>
     <p>ORCID: 0009-0009-0435-9161</p>
 
@@ -29,7 +29,7 @@ latest_posts:
   limit: 3
 ---
 
-I am Adnan Abbas Shah, from Jhang, currently based in Islamabad. I work as GIS Consultant at Sustainable Environmental Management (SEM) Pvt. Ltd., Islamabad, and conduct research at the Environmental and Air Quality Research Lab, Department of Meteorology, COMSATS University Islamabad.
+I am Adnan Abbas Shah, from Jhang, Pakistan, and since October 2026 a PhD student at the University of Bari Aldo Moro, Italy. I work as GIS Consultant at Sustainable Environmental Management (SEM) Pvt. Ltd., Islamabad, and conduct research at the Environmental and Air Quality Research Lab, Department of Meteorology, COMSATS University Islamabad.
 
 At SEM I lead geospatial project delivery, environmental impact assessment support, Web GIS development, and client advisory on remote sensing solutions, having progressed from GIS Analyst to Specialist to Consultant since 2023.
 
@@ -39,4 +39,4 @@ I received my MS in Remote Sensing and GIS from COMSATS University Islamabad in 
 
 Independently I have completed over thirty freelance and consulting projects for research groups, graduate students, and organizations across eight countries, covering flood and drought hazard mapping, land cover analysis, climate data processing, and spatial modelling.
 
-I am seeking a PhD position in Earth observation, hydroclimatology, or GeoAI.
+I also turn open satellite data into short films: the mangroves of the Indus delta, the 2022 flood in Sindh, the smog of Lahore and others. They are on the [visualizations](/visualizations/) page and on my [portfolio](https://adnanabbasshah.netlify.app).

@@ -19,6 +19,13 @@ cv:
 
   sections:
     Education:
+      - institution: University of Bari Aldo Moro
+        location: Bari, Italy
+        area: ""
+        studyType: PhD
+        start_date: 2026-10
+        end_date: present
+
       - institution: COMSATS University Islamabad
         location: Islamabad, Pakistan
         area: Remote Sensing and GIS
